@@ -1,0 +1,200 @@
+[
+  {
+    "taskId": "d3a8f5e2-0001-4b2e-9f1b-000000000001",
+    "title": "Write project README",
+    "description": "Create README with setup, routes and examples",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": null,
+    "tags": [
+      "documentation",
+      "project"
+    ],
+    "createdAt": "2025-09-01T08:00:00.000Z",
+    "updatedAt": "2025-09-01T08:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0002-4b2e-9f1b-000000000002",
+    "title": "Design database schema (in-memory prototype)",
+    "description": "Decide fields and structure for in-memory implementation",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2025-09-05T12:00:00.000Z",
+    "tags": [
+      "design"
+    ],
+    "createdAt": "2025-09-02T09:00:00.000Z",
+    "updatedAt": "2025-09-05T12:01:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0003-4b2e-9f1b-000000000003",
+    "title": "Implement validation",
+    "description": "Add Joi schemas and middleware for request validation",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2025-09-07T15:00:00.000Z",
+    "tags": [
+      "backend",
+      "validation"
+    ],
+    "createdAt": "2025-09-03T10:00:00.000Z",
+    "updatedAt": "2025-09-04T11:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0004-4b2e-9f1b-000000000004",
+    "title": "Create controllers and routes",
+    "description": "CRUD controllers for tasks and routes wiring",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": null,
+    "tags": [
+      "backend",
+      "routes"
+    ],
+    "createdAt": "2025-09-04T11:00:00.000Z",
+    "updatedAt": "2025-09-06T16:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0005-4b2e-9f1b-000000000005",
+    "title": "Add logging with Morgan",
+    "description": "Enable logging middleware for development",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": null,
+    "tags": [
+      "devops"
+    ],
+    "createdAt": "2025-09-06T13:00:00.000Z",
+    "updatedAt": "2025-09-06T13:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0006-4b2e-9f1b-000000000006",
+    "title": "Postman tests: create task",
+    "description": "Automated test to POST new tasks",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": null,
+    "tags": [
+      "testing"
+    ],
+    "createdAt": "2025-09-07T14:00:00.000Z",
+    "updatedAt": "2025-09-07T14:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0007-4b2e-9f1b-000000000007",
+    "title": "Postman tests: get tasks",
+    "description": "Test list fetch and filters",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": null,
+    "tags": [
+      "testing"
+    ],
+    "createdAt": "2025-09-07T15:00:00.000Z",
+    "updatedAt": "2025-09-07T15:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0008-4b2e-9f1b-000000000008",
+    "title": "Implement delete route",
+    "description": "Return 204 on success",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": null,
+    "tags": [
+      "backend"
+    ],
+    "createdAt": "2025-09-08T09:00:00.000Z",
+    "updatedAt": "2025-09-08T09:30:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0009-4b2e-9f1b-000000000009",
+    "title": "Add sample client scripts",
+    "description": "curl and node examples to exercise API",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": null,
+    "tags": [
+      "examples"
+    ],
+    "createdAt": "2025-09-09T10:00:00.000Z",
+    "updatedAt": "2025-09-09T10:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0010-4b2e-9f1b-000000000010",
+    "title": "Refactor controllers",
+    "description": "Make code more modular",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2025-09-20T10:00:00.000Z",
+    "tags": [
+      "refactor"
+    ],
+    "createdAt": "2025-09-10T11:00:00.000Z",
+    "updatedAt": "2025-09-10T11:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0011-4b2e-9f1b-000000000011",
+    "title": "Create CI workflow",
+    "description": "Add GitHub Actions to run basic lint/test steps",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": null,
+    "tags": [
+      "ci"
+    ],
+    "createdAt": "2025-09-11T12:00:00.000Z",
+    "updatedAt": "2025-09-11T12:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0012-4b2e-9f1b-000000000012",
+    "title": "UX: define responses",
+    "description": "Decide shape of error and success responses",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": null,
+    "tags": [
+      "design"
+    ],
+    "createdAt": "2025-09-12T13:00:00.000Z",
+    "updatedAt": "2025-09-12T13:10:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0013-4b2e-9f1b-000000000013",
+    "title": "Add sample data generator",
+    "description": "Script to create sample tasks JSON",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": null,
+    "tags": [
+      "tools"
+    ],
+    "createdAt": "2025-09-13T08:00:00.000Z",
+    "updatedAt": "2025-09-13T08:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0014-4b2e-9f1b-000000000014",
+    "title": "Security review",
+    "description": "Check inputs and handle bad content",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2025-09-21T09:00:00.000Z",
+    "tags": [
+      "security"
+    ],
+    "createdAt": "2025-09-14T09:00:00.000Z",
+    "updatedAt": "2025-09-14T09:00:00.000Z"
+  },
+  {
+    "taskId": "d3a8f5e2-0015-4b2e-9f1b-000000000015",
+    "title": "Finalize deliverables",
+    "description": "README, Postman collection, sample data",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2025-09-30T12:00:00.000Z",
+    "tags": [
+      "release"
+    ],
+    "createdAt": "2025-09-15T10:00:00.000Z",
+    "updatedAt": "2025-09-15T10:00:00.000Z"
+  }
+]
